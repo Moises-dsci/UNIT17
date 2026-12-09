@@ -1,0 +1,43 @@
+{
+  "family": "Bosque aleatorio",
+  "threshold": 0.8669032544363797,
+  "features": [
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Flow Bytes/s",
+    "Bwd Packet Length Std"
+  ],
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  },
+  "decision": "Sugerir revisión humana en modo sombra",
+  "data": "CICIDS2017, muestra determinista de CSV públicos",
+  "seed": 42,
+  "fpr_limit": 0.01,
+  "recall_goal": 0.95,
+  "validation": {
+    "fold_ap": [
+      0.9823634785988273,
+      0.9879904067122868,
+      0.9567304266825033
+    ],
+    "recall": 0.816661373981158,
+    "fpr": 0.005498923559774855
+  },
+  "test": {
+    "VP": 1815.0,
+    "FP": 26.0,
+    "FN": 547.0,
+    "VN": 9612.0,
+    "recall": 0.7684165961049958,
+    "FPR": 0.0026976551151691223,
+    "precision": 0.9858772406300923,
+    "F1": 0.8636688079942898,
+    "coste_por_1000": 922.5,
+    "AP": 0.9780071814615104,
+    "ROC_AUC": 0.9932244323248417
+  }
+}

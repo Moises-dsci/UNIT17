@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+project/batch_predictions.csv
+project/data/CICIDS2017.csv
+project/data/CICIDS2017.csv.gz

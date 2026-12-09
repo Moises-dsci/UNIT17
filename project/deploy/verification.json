@@ -1,0 +1,16 @@
+{
+  "solicitudes_iguales": 15,
+  "discrepancia_maxima_lote": 0.0,
+  "discrepancia_maxima_api": 8.131516293641283e-17,
+  "rechazos": {
+    "Sin clave": 401,
+    "Clave incorrecta": 401,
+    "Duración ausente": 422,
+    "Paquetes negativos": 422,
+    "Campo no previsto": 422
+  },
+  "ejemplo_api": {
+    "score": 0.6882549024092773,
+    "alerta": 0
+  }
+}
