@@ -143,6 +143,12 @@ flowchart LR
 
 En la prueba interna, **Bosque aleatorio** detectó **1815** flujos de ataque y omitió **547**. Hubo **26** falsas alertas. Esto equivale a un recall de **76.84%** y una tasa de falsos positivos de **0.27%** con umbral **0.866903**. Estos recuentos se usarían para estimar la carga del equipo solo tras medir un periodo local comparable.
 
+En la comprobación adicional por día, reajustando con flujos de lunes a jueves, el recall del
+viernes fue **26,45 %** y la tasa de falsos positivos **0,55 %**. BOT, DDoS y PortScan estaban
+presentes el viernes y ausentes del ajuste. La configuración procede de la evaluación principal.
+El diagnóstico refuerza el uso de triaje en sombra y la necesidad de una captura posterior
+independiente para decidir si el piloto puede avanzar.
+
 La muestra elimina combinaciones duplicadas y ambiguas, y la prueba procede de las mismas
 capturas históricas en una partición aleatoria. Los resultados no fijan la capacidad de detectar
 ataques nuevos ni de operar con otro exportador de flujos. Si cae el servicio, se conserva la
